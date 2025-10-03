@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width" ,initial-scale=1.0">
+    <title>Weather Update</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="script.js"></script>
+</head>
+
+
+<body class="h-full m-0 p-0">
+    <div class="absolute w-screen h-screen">
+        <img src="E:\Geolocation App\Images\Image1920x1080.jpg" class="w-full h-full object-cover">
+    </div>
+    <div
+        class="relative flex flex-col md:flex-row gap-4 p-4 bg-white rounded-xl shadow-lg w-full max-w-4xl justify-center items-center top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-center">
+        <div class="bg-blue-50 p-4 rounded-lg shadow-md w-full md:w-1/2 text-center">
+            <h2 class="text-xl font-semibold mb-4 text-indigo-700">Weather Info</h2>
+            <p class="text-gray-700" id="location">Location:<span id="location">--</span></p>
+            <p class="text-gray-700" id="temperature">Temperature:<span id="temperature">--°C</span></p>
+            <!-- <p class="text-gray-700" id="Condition">Condition:<span id="condition">--</span></p> -->
+        </div>
+        <div class="bg-indigo-50 p-4 rounded-lg shadow-md w-full md:w-1/2 text-center">
+            <h2 class="text-xl font-semibold mb-4 text-indigo-700">Search By City/Location</h2>
+            <!-- <input type="text" id="latinput" placeholder="latitude" class="w-full p-2 border rounded mb-2">
+            <input type="text" id="longinput" placeholder="longitude" class="w-full p-2 border rounded mb-2">-->
+            <input type="text" id="City" placeholder="City" class="w-full p-2 border rounded mb-2">
+            <button onclick="GetWeather()"
+                class="bg-indigo-600 text-white px-4 py-2 rounded hover:bg-indigo-600 transition">Get Weather</button>
+
+        </div>
+    </div>
+</body>
+
+</html>
